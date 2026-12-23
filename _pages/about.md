@@ -13,6 +13,8 @@ Hello ! **I am hiring Postdocs, Ph.D. Students, and Ph.D. Interns for 2028**. Pl
 
 **Contact:** el-mehdi.er-raqabi [at] fsa.ulaval [dot] ca
 
+**Note:** Due to the high volume of inquiries, I will only respond to candidates whose profiles align with my research interests and available opportunities. Generic or LLM-generated emails will not be considered.
+
 Academic Bio
 ------
 
