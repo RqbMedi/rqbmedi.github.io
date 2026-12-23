@@ -4,10 +4,10 @@ title: #"Personal Website"
 author_profile: true
 ---
 
-Hello ! **I am hiring Postdocs, Ph.D. Students, and Ph.D. Interns for 2028**. Please email the following: 
+Hello ! **I am hiring Postdocs, Ph.D. Students, M.Sc. Students, and Interns for 2028**. Please email the following: 
 
 1. Curriculum Vitae and Transcripts, 
-2. Briefly, why do you want to pursue a Postdoc, Ph.D. Program, or Ph.D. Internship?
+2. Briefly, why do you want to pursue a Postdoc, Ph.D. Program, M.Sc. Program, or Internship?
 3. Briefly, why do you want to work with me? 
 4. Briefly, what is your career plan, e.g., Academia or Industry?
 
