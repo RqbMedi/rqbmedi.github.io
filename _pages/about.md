@@ -34,6 +34,8 @@ News
 ------
 - 27/11/2026: Paper "A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks" was **accepted** to Journal *Transportation Science* 🎉
 - 25/11/2026: Paper "Scheduling and routing in the flexible job shop with heterogeneous transbots and zoning: a constraint programming approach" was **accepted** to Journal *International Journal of Production Research* 🎉
+- 07/10/2026: Paper "ReOpt-LLM: Structured Model Patches and LLM-Guided Re-Optimization" was **accepted** to *NeurIPS Workshop on MLxOR
+NeurIPS Workshop on MLxOR* 🎉
 - 12/12/2025: I completed my Postodc at the Georgia Institute of Technology and will continue collaborations as a **Research Affiliate** starting January 2026 🚀
 - 14/11/2025: I will join Laval University as an **Assistant Professor** starting January 2026 🚀
 - 14/08/2025: Paper "A Decomposition Matheuristic for the Transient Stability Constrained Unit Commitment at Hydro-Quebec" was **accepted** to Journal *IEEE Transactions on Power Systems* 🎉
