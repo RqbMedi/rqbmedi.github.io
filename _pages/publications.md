@@ -12,9 +12,9 @@ Publications
 
 Published & Under Review
 ------
-**1. [A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks](https://arxiv.org/abs/2511.18269)**
+**1. [A Fair OR–ML Framework for Resource Substitution in Large-Scale Networks](https://pubsonline.informs.org/doi/abs/10.1287/trsc.2025.0581)**
  - Authors: Mohan Ved, **Er Raqabi El Mehdi** and Van Hentenryck Pascal
- - **Published** in *Transportation Science*, 2027
+ - **Published** in *Transportation Science*, 2026
 
 **2. [Scheduling and Routing in the Flexible Job Shop with Heterogeneous Transbots and Zoning: A Constraint Programming Approach](https://doi.org/10.1080/00207543.2026.2774323)**
  - Authors: Arnovi Moinuddin, **Er Raqabi El Mehdi** and Van Hentenryck Pascal
